@@ -1,0 +1,7 @@
+- generic [ref=e2]:
+  - article
+  - generic [ref=e3]:
+    - img [ref=e5]
+    - generic [ref=e38]:
+      - heading "Log In" [level=2] [ref=e41]
+      - generic [ref=e43]

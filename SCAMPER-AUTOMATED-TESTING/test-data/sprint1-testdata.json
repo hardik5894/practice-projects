@@ -1,0 +1,37 @@
+{
+    "adminUser": {
+        "email": "scamper.admin@yopmail.com",
+        "password": "Admin@123",
+        "newPassword": "Admin@1234",
+        "name": "Admin User",
+        "phone": "123-456-7890",
+        "address": "123 Admin Street"
+    },
+    "forgotPassword": {
+        "validEmail": "scamper.admin@yopmail.com",
+        "invalidEmail": "invalid@example.com",
+        "newPassword": "NewPassword@123",
+        "confirmPassword": "NewPassword@123"
+    },
+    "termsAndConditions": {
+        "sampleContent": "<h1>Terms and Conditions</h1><p>This is a sample terms and conditions content for testing purposes.</p><ul><li>Term 1</li><li>Term 2</li></ul>",
+        "updatedContent": "<h1>Updated Terms and Conditions</h1><p>This is updated content with new terms and conditions.</p>"
+    },
+    "privacyPolicy": {
+        "sampleContent": "<h1>Privacy Policy</h1><p>This is a sample privacy policy content for testing purposes.</p><p>We respect your privacy and protect your data.</p>",
+        "updatedContent": "<h1>Updated Privacy Policy</h1><p>This is updated privacy policy content with new information.</p>"
+    },
+    "profile": {
+        "updatedFirstName": "Updated",
+        "updatedLastName": "Admin",
+        "updatedPhone": "9707424468",
+        "countryCode": "+1"
+    },
+    "changePassword": {
+        "currentPassword": "Admin@123",
+        "newPassword": "NewPassword@123",
+        "confirmPassword": "NewPassword@123",
+        "incorrectCurrentPassword": "WrongPassword@123",
+        "mismatchPassword": "DifferentPassword@123"
+    }
+}

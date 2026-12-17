@@ -1,0 +1,23 @@
+import { Page } from "@playwright/test";
+import { ContactUsPageConstants } from "./PageConstants";
+
+export class PageObjects {
+    page:Page;
+    contactUsPageConstants:ContactUsPageConstants;
+
+    constructor(page: Page) {
+        this.page = page;
+        this.contactUsPageConstants = new ContactUsPageConstants(this.page);
+    }
+    async ContactUs(fullname, phonenumber, email, budget, projectdetails)
+    {
+    await this.contactUsPageConstants.getstarted_Button.click();
+    await this.contactUsPageConstants.fullname_InputField.fill(fullname);
+    await this.contactUsPageConstants.phonenumber_InputField.fill(phonenumber);
+    await this.contactUsPageConstants.email_InputField.fill(email);
+    await this.contactUsPageConstants.budget_InputField.fill(budget);
+    await this.contactUsPageConstants.projectdetails_InputField.fill(projectdetails);
+    await this.contactUsPageConstants.privacyPolicy_Checkbox.check();
+    await this.contactUsPageConstants.sendmessage_Button.click();
+    }
+}

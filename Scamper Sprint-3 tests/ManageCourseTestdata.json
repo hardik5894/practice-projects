@@ -1,0 +1,29 @@
+{
+    "superAdmin": {
+        "username": "scamper.admin@yopmail.com",
+        "password": "Admin@123"
+    },
+    "courseManagement": {
+        "testCourseName": "STEM Basics",
+        "updatedCourseName": "STEM Basics Updated",
+        "testChapterCount": 5,
+        "testChapterName": "Introduction to STEM",
+        "testGrades": "Grade 6-8",
+        "validSpheroURL": "https://sphero.com",
+        "invalidURL": "sphero123",
+        "validDurablesConsumablesURL": "https://durables-consumables.com",
+        "invalidDurablesConsumablesURL": "www.test",
+        "inactiveCourseName": "Inactive Course",
+        "assignedCourseName": "Assigned Course",
+        "courseDescription": "This is a comprehensive course covering fundamental STEM concepts",
+        "updatedCourseDescription": "Updated course description with new content",
+        "longCourseName": "A very long course name that exceeds the maximum allowed length of 256 characters and should trigger validation error when entered in the course name field. This is a test string to verify that the system properly validates the maximum length constraint for course names.",
+        "longCourseDescription": "A very long course description that exceeds the maximum allowed length and should trigger validation error when entered in the course description field.",
+        "searchTerm": "STEM",
+        "nonExistentSearchTerm": "XYZ123NonExistent",
+        "courseNameWithSpecialChars": "STEM & Robotics 2024!",
+        "courseNameWithXSS": "<script>alert('XSS')</script>",
+        "emptyCourseName": "",
+        "emptyCourseDescription": ""
+    }
+}

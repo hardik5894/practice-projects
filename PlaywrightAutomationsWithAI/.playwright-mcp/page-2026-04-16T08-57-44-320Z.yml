@@ -1,0 +1,38 @@
+- generic [ref=e5]:
+  - article
+  - generic [ref=e6]:
+    - img [ref=e8]
+    - generic [ref=e41]:
+      - heading "Log In" [level=2] [ref=e44]
+      - generic [ref=e46]:
+        - generic [ref=e47]:
+          - generic [ref=e48]:
+            - generic [ref=e51]:
+              - generic "Email" [ref=e53]: "* Email"
+              - textbox "* Email" [ref=e57]:
+                - /placeholder: Enter your registered email
+                - text: emilythompson_123@yopmail.com
+            - generic [ref=e60]:
+              - generic "Password" [ref=e62]: "* Password"
+              - generic [ref=e66]:
+                - textbox "* Password" [active] [ref=e67]:
+                  - /placeholder: Enter your password
+                  - text: Admin@123
+                - img "eye-invisible" [ref=e69] [cursor=pointer]:
+                  - img [ref=e70]
+            - generic [ref=e73]: Forgot Password?
+          - button "loading Login" [disabled] [ref=e75]:
+            - generic:
+              - img "loading":
+                - img
+            - generic: Login
+        - generic [ref=e78]: Or
+        - generic [ref=e80]:
+          - button "Continue with Google" [ref=e81] [cursor=pointer]:
+            - generic [ref=e82]:
+              - img [ref=e83]
+              - generic [ref=e88]: Continue with Google
+          - button "Continue with Clever" [ref=e89] [cursor=pointer]:
+            - generic [ref=e90]:
+              - img [ref=e91]
+              - generic [ref=e96]: Continue with Clever

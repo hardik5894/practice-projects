@@ -1,0 +1,61 @@
+{
+    "validAdminUser": {
+      "username": "scamper.admin@yopmail.com",
+      "password": "Admin@123"
+    },
+    "invalidAdminUser": {
+      "username": "invalid@example.com",
+      "password": "Wrongp@ssword123"
+    },
+    "validSchoolAdminUser": {
+      "username": "sophiemartin_123@yopmail.com",
+      "password": "Admin@123"
+    },
+    "invalidSchoolAdminUser": {
+      "username": "invalid@example.com",
+      "password": "Wrongp@ssword123"
+    },
+    "validTeacherUser": {
+      "username": "benjamin.davis05@yopmail.com",
+      "password": "Admin@123"
+    },
+    "invalidTeacherUser": {
+      "username": "invalid@example.com",
+      "password": "Wrongp@ssword123"
+    },
+    "validStudentUser": {
+      "username": "scamper.student@yopmail.com",
+      "password": "Student@123"
+    },
+    "invalidStudentUser": {
+      "username": "invalid@example.com",
+      "password": "Wrongp@ssword123"
+    },
+    "emptyCredentials": {
+      "username": "",
+      "password": ""
+    },
+    "users": [
+      {
+        "username": "user1@example.com",
+        "password": "User1@123",
+        "role": "admin"
+      },
+      {
+        "username": "user2@example.com",
+        "password": "User2@123",
+        "role": "school admin"
+      },
+      {
+        "username": "user3@example.com",
+        "password": "User3@123",
+        "role": "teacher"
+      },
+      {
+        "username": "user4@example.com",
+        "password": "User4@123",
+        "role": "student"
+      }
+    ]
+  }
+  

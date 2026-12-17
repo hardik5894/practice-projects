@@ -1,0 +1,187 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - article
+    - generic [ref=e3]:
+      - banner [ref=e4]:
+        - generic [ref=e5]:
+          - img [ref=e8]
+          - generic [ref=e33]:
+            - img [ref=e37] [cursor=pointer]
+            - img [ref=e41]
+      - generic [ref=e42]:
+        - complementary [ref=e43]:
+          - menu [ref=e45]:
+            - menuitem "Dashboard" [ref=e46] [cursor=pointer]:
+              - img [ref=e48]
+              - generic [ref=e54]: Dashboard
+            - menuitem "Manage Chapter" [ref=e55] [cursor=pointer]:
+              - img [ref=e57]
+              - generic [ref=e61]: Manage Chapter
+            - menuitem "Manage School" [ref=e62] [cursor=pointer]:
+              - img [ref=e64]
+              - generic [ref=e69]: Manage School
+            - menuitem "Teacher Learning" [ref=e70] [cursor=pointer]:
+              - img [ref=e72]
+              - generic [ref=e76]: Teacher Learning
+            - menuitem "Course" [ref=e77] [cursor=pointer]:
+              - img [ref=e79]
+              - generic [ref=e82]: Course
+            - menuitem "FAQs" [expanded] [ref=e83] [cursor=pointer]:
+              - img [ref=e85]
+              - generic [ref=e89]: FAQs
+            - menu [ref=e90]:
+              - menuitem "FAQs Categories" [ref=e91] [cursor=pointer]:
+                - generic [ref=e92]: FAQs Categories
+              - menuitem "Manage FAQs" [ref=e93] [cursor=pointer]:
+                - generic [ref=e94]: Manage FAQs
+            - menuitem "CMS" [ref=e95] [cursor=pointer]:
+              - img [ref=e97]
+              - generic [ref=e102]: CMS
+          - img "menu-fold" [ref=e104] [cursor=pointer]:
+            - img [ref=e105]
+        - main [ref=e107]:
+          - generic [ref=e110]:
+            - generic [ref=e114]:
+              - heading "Manage FAQs Categories" [level=4] [ref=e116]
+              - button "plus Add New Category" [ref=e118] [cursor=pointer]:
+                - img "plus" [ref=e120]:
+                  - img [ref=e121]
+                - generic [ref=e124]: Add New Category
+            - generic [ref=e125]:
+              - generic [ref=e134]:
+                - img "search" [ref=e137]:
+                  - img [ref=e138]
+                - textbox "Search" [ref=e140]
+              - generic [ref=e145]:
+                - table [ref=e149]:
+                  - rowgroup [ref=e151]:
+                    - row "FAQs Category Name Created on Last Updated by Last Updated on Action" [ref=e152]:
+                      - columnheader "FAQs Category Name" [ref=e153] [cursor=pointer]:
+                        - generic [ref=e154]:
+                          - generic [ref=e155]: FAQs Category Name
+                          - generic [ref=e157]:
+                            - img [ref=e158]:
+                              - img [ref=e159]
+                            - img [ref=e161]:
+                              - img [ref=e162]
+                      - columnheader "Created on" [ref=e164] [cursor=pointer]:
+                        - generic [ref=e165]:
+                          - generic [ref=e166]: Created on
+                          - generic [ref=e168]:
+                            - img [ref=e169]:
+                              - img [ref=e170]
+                            - img [ref=e172]:
+                              - img [ref=e173]
+                      - columnheader "Last Updated by" [ref=e175]
+                      - columnheader "Last Updated on" [ref=e176] [cursor=pointer]:
+                        - generic [ref=e177]:
+                          - generic [ref=e178]: Last Updated on
+                          - generic [ref=e180]:
+                            - img [ref=e181]:
+                              - img [ref=e182]
+                            - img [ref=e184]:
+                              - img [ref=e185]
+                      - columnheader "Action" [ref=e187]
+                  - rowgroup [ref=e188]:
+                    - row "General Information 12/19/25 18:06 Scamper Admin 12/19/25 18:06 edit delete" [ref=e189]:
+                      - cell "General Information" [ref=e190]
+                      - cell "12/19/25 18:06" [ref=e191]
+                      - cell "Scamper Admin" [ref=e192]
+                      - cell "12/19/25 18:06" [ref=e193]
+                      - cell "edit delete" [ref=e194]:
+                        - generic [ref=e195]:
+                          - button "edit" [ref=e197] [cursor=pointer]:
+                            - img "edit" [ref=e199]:
+                              - img [ref=e200]
+                          - button "delete" [ref=e203] [cursor=pointer]:
+                            - img "delete" [ref=e205]:
+                              - img [ref=e206]
+                    - row "Login 12/18/25 15:01 Scamper Admin 12/18/25 15:01 edit delete" [ref=e208]:
+                      - cell "Login" [ref=e209]
+                      - cell "12/18/25 15:01" [ref=e210]
+                      - cell "Scamper Admin" [ref=e211]
+                      - cell "12/18/25 15:01" [ref=e212]
+                      - cell "edit delete" [ref=e213]:
+                        - generic [ref=e214]:
+                          - button "edit" [ref=e216] [cursor=pointer]:
+                            - img "edit" [ref=e218]:
+                              - img [ref=e219]
+                          - button "delete" [ref=e222] [cursor=pointer]:
+                            - img "delete" [ref=e224]:
+                              - img [ref=e225]
+                    - row "Attendance 12/18/25 15:01 Scamper Admin 12/18/25 15:01 edit delete" [ref=e227]:
+                      - cell "Attendance" [ref=e228]
+                      - cell "12/18/25 15:01" [ref=e229]
+                      - cell "Scamper Admin" [ref=e230]
+                      - cell "12/18/25 15:01" [ref=e231]
+                      - cell "edit delete" [ref=e232]:
+                        - generic [ref=e233]:
+                          - button "edit" [ref=e235] [cursor=pointer]:
+                            - img "edit" [ref=e237]:
+                              - img [ref=e238]
+                          - button "delete" [ref=e241] [cursor=pointer]:
+                            - img "delete" [ref=e243]:
+                              - img [ref=e244]
+                    - row "Notifications 12/18/25 15:00 Scamper Admin 12/18/25 15:00 edit delete" [ref=e246]:
+                      - cell "Notifications" [ref=e247]
+                      - cell "12/18/25 15:00" [ref=e248]
+                      - cell "Scamper Admin" [ref=e249]
+                      - cell "12/18/25 15:00" [ref=e250]
+                      - cell "edit delete" [ref=e251]:
+                        - generic [ref=e252]:
+                          - button "edit" [ref=e254] [cursor=pointer]:
+                            - img "edit" [ref=e256]:
+                              - img [ref=e257]
+                          - button "delete" [ref=e260] [cursor=pointer]:
+                            - img "delete" [ref=e262]:
+                              - img [ref=e263]
+                    - row "Account & Access 12/18/25 10:39 Scamper Admin 12/18/25 10:39 edit delete" [ref=e265]:
+                      - cell "Account & Access" [ref=e266]
+                      - cell "12/18/25 10:39" [ref=e267]
+                      - cell "Scamper Admin" [ref=e268]
+                      - cell "12/18/25 10:39" [ref=e269]
+                      - cell "edit delete" [ref=e270]:
+                        - generic [ref=e271]:
+                          - button "edit" [ref=e273] [cursor=pointer]:
+                            - img "edit" [ref=e275]:
+                              - img [ref=e276]
+                          - button "delete" [ref=e279] [cursor=pointer]:
+                            - img "delete" [ref=e281]:
+                              - img [ref=e282]
+                - list [ref=e284]:
+                  - listitem [ref=e285]: Total 5 items
+                  - listitem "Previous Page" [ref=e286]:
+                    - button "left" [disabled] [ref=e287]:
+                      - img "left" [ref=e288]:
+                        - img [ref=e289]
+                  - listitem "1" [ref=e291] [cursor=pointer]:
+                    - generic [ref=e292]: "1"
+                  - listitem "Next Page" [ref=e293]:
+                    - button "right" [disabled] [ref=e294]:
+                      - img "right" [ref=e295]:
+                        - img [ref=e296]
+                  - listitem [ref=e298]:
+                    - generic "Page Size" [ref=e299] [cursor=pointer]:
+                      - generic [ref=e300]:
+                        - combobox "Page Size" [ref=e302]
+                        - generic "10 / page" [ref=e303]
+                      - generic:
+                        - img:
+                          - img
+            - button [ref=e304] [cursor=pointer]
+  - generic [ref=e305]:
+    - dialog:
+      - generic [ref=e306]:
+        - generic [ref=e308]:
+          - img [ref=e310]
+          - paragraph [ref=e314]: Delete
+          - generic [ref=e315]: Are you sure you want to delete "General Information"?
+        - generic [ref=e316]:
+          - button "No" [ref=e317] [cursor=pointer]:
+            - generic [ref=e318]: "No"
+          - button "Yes" [ref=e319] [cursor=pointer]:
+            - generic [ref=e320]: "Yes"
+```

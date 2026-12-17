@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc:*)",
+      "Bash(npx playwright test:*)",
+      "Bash(npx tsx:*)",
+      "Bash(npm install:*)",
+      "Bash(python3:*)",
+      "Bash(pip3 install:*)",
+      "mcp__ide__getDiagnostics",
+      "WebFetch(domain:react-scamper-admin.agiletechnologies.in)",
+      "Bash(npx ts-node:*)",
+      "mcp__plugin_playwright_playwright__browser_navigate",
+      "mcp__plugin_playwright_playwright__browser_click",
+      "mcp__plugin_playwright_playwright__browser_close",
+      "mcp__plugin_playwright_playwright__browser_snapshot",
+      "mcp__plugin_playwright_playwright__browser_fill_form",
+      "mcp__plugin_playwright_playwright__browser_evaluate",
+      "Bash(npx husky:*)",
+      "Bash(npm list:*)",
+      "Bash(sudo chown:*)",
+      "Bash(npm run:*)",
+      "Bash(curl -s https://node-scamper.agiletechnologies.in/api-json)",
+      "Bash(curl -s https://node-scamper.agiletechnologies.in/api)",
+      "WebFetch(domain:node-scamper.agiletechnologies.in)",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"%{http_code}\" \"https://node-scamper.agiletechnologies.in/docs\")",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"%{http_code}\" \"https://node-scamper.agiletechnologies.in/swagger\")",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"%{http_code}\" \"https://node-scamper.agiletechnologies.in/swagger.json\")",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"%{http_code}\" \"https://node-scamper.agiletechnologies.in/openapi.json\")",
+      "Bash(/usr/bin/curl -s -o /dev/null -w \"%{http_code}\" \"https://node-scamper.agiletechnologies.in/docs-json\")",
+      "Bash(/usr/bin/curl -s \"https://node-scamper.agiletechnologies.in\")",
+      "Bash(/usr/bin/curl -s \"https://node-scamper.agiletechnologies.in/swagger-ui-init.js\")"
+    ]
+  }
+}

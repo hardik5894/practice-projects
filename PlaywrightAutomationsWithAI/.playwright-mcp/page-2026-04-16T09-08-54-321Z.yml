@@ -1,0 +1,33 @@
+- generic [ref=e2]:
+  - article
+  - generic [ref=e3]:
+    - img [ref=e5]
+    - generic [ref=e38]:
+      - heading "Log In" [level=2] [ref=e41]
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - generic [ref=e45]:
+            - generic [ref=e48]:
+              - generic "Email" [ref=e50]: "* Email"
+              - textbox "* Email" [ref=e54]:
+                - /placeholder: Enter your registered email
+            - generic [ref=e57]:
+              - generic "Password" [ref=e59]: "* Password"
+              - generic [ref=e63]:
+                - textbox "* Password" [ref=e64]:
+                  - /placeholder: Enter your password
+                - img "eye-invisible" [ref=e66] [cursor=pointer]:
+                  - img [ref=e67]
+            - generic [ref=e70]: Forgot Password?
+          - button "Login" [disabled] [ref=e72]:
+            - generic: Login
+        - generic [ref=e75]: Or
+        - generic [ref=e77]:
+          - button "Continue with Google" [ref=e78] [cursor=pointer]:
+            - generic [ref=e79]:
+              - img [ref=e80]
+              - generic [ref=e85]: Continue with Google
+          - button "Continue with Clever" [ref=e86] [cursor=pointer]:
+            - generic [ref=e87]:
+              - img [ref=e88]
+              - generic [ref=e93]: Continue with Clever
